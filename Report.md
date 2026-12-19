@@ -6,9 +6,9 @@ Prepared by Frida Ibarra for the Monitoring & Evaluation Fundamentals course, Un
 
 ## Summary
 
-- People live longer in **higher-income countries**: correlation 0.61.
-- **Health spending as a share of GDP is only weakly related** to life expectancy: correlation 0.21, and not statistically significant once income and inflation are included (p = 0.102).
-- **Higher inflation goes with slightly lower life expectancy**, but the evidence is borderline (p = 0.044).
+- People live longer in higher-income countries: correlation 0.61.
+- Health spending as a share of GDP is only weakly related to life expectancy: correlation 0.21, and not statistically significant once income and inflation are included (p = 0.102).
+- Higher inflation goes with slightly lower life expectancy, but the evidence is borderline (p = 0.044).
 - These are associations at one point in time. They do not show what would happen if a country changed its income, spending or inflation.
 
 ## Correlations with life expectancy
@@ -38,18 +38,18 @@ Ordinary least squares, 167 countries, life expectancy in years. R² = 0.407.
 
 Among the ten countries with the highest income per person:
 
-- **United States:** highest health spending (17.9% of GDP), life expectancy 78.7 years.
-- **Singapore:** highest life expectancy (82.7 years), health spending 3.96% of GDP.
+- United States: highest health spending (17.9% of GDP), life expectancy 78.7 years.
+- Singapore: highest life expectancy (82.7 years), health spending 3.96% of GDP.
 
 This shows that spending share and life expectancy do not always move together. It does not show why. Health system efficiency is one possible reason, and this analysis did not test it.
 
 ## Limits
 
-- **One observation per country.** Changes over time cannot be studied.
-- **Missing factors**, such as education, inequality, conflict and disease burden, may explain part of the associations.
-- **Income enters in raw units.** The link usually flattens at high incomes, so a log scale would probably fit better.
-- **Outliers.** The errors are skewed and one country has a life expectancy of 32.1 years. Standard errors are not robust to this, which matters most for the borderline inflation result.
-- **Data from Kaggle.** The year and original sources should be confirmed before the figures are used elsewhere.
+- There is one observation per country, so changes over time cannot be studied.
+- Factors left out of the model, such as education, inequality, conflict and disease burden, may explain part of the associations.
+- Income enters in raw units. The link usually flattens at high incomes, so a log scale would probably fit better.
+- The errors are skewed and one country has a life expectancy of 32.1 years. Standard errors are not robust to this, which matters most for the borderline inflation result.
+- The data come from Kaggle. The year and original sources should be confirmed before the figures are used elsewhere.
 
 ## Next step
 
