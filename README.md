@@ -23,6 +23,17 @@ These are associations from one observation per country and do not show causal e
 
 [Country data, Kaggle](https://www.kaggle.com/datasets/rohan0301/unsupervised-learning-on-country-data). The notebook downloads it, which needs a Kaggle API key. Columns used: `income` (income per person), `health` (health spending, % of GDP), `inflation` (%), `life_expec` (years), plus `child_mort`, `total_fer`, `gdpp`, `exports` and `imports` in the correlations.
 
+## Run it
+
+```
+pip install -r requirements.txt
+jupyter notebook main.ipynb
+```
+
 ## Tools
 
 Python: pandas, statsmodels, seaborn, matplotlib, plotly.
+
+## Licence
+
+Code: MIT, see [LICENSE](LICENSE). It does not cover the Kaggle data.

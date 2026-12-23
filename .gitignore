@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+Country-data.csv
+data-dictionary.csv
+*.zip
